@@ -113,6 +113,8 @@ Click "Analyze Transaction" to get fraud prediction and risk score.
 - **Streamlit** - Web interface
 - **NumPy** - Numerical computing
 
+## Deployed
+- **Live Link** - https://upifrauddetection.streamlit.app/
 ## License
 
 MIT License - Free for hackathon and educational use
